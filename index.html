@@ -1,0 +1,159 @@
+<!-- <!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Resort | Luxury Stay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm transition-all">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-purple" href="#">AURA RESORT</a>
+            
+            <div class="d-flex align-items-center order-lg-last">
+                <button class="btn btn-link nav-link px-3" id="themeToggle">
+                    <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                </button>
+                <button class="navbar-toggler border-0 ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto small fw-bold text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#lounge">Lounge</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-header d-flex align-items-center">
+        <div class="container text-center text-white">
+            <h1 class="display-1 h-font mb-3">Timeless Luxury</h1>
+            <p class="lead mb-4">A minimalist retreat designed for the modern soul.</p>
+            <a href="#rooms" class="btn btn-purple px-5 py-3 rounded-0">Explore Rooms</a>
+        </div>
+    </header>
+
+    <section id="rooms" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="h-font display-5 mt-4">The Collection</h2>
+                <div class="underline mx-auto mb-4"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="room-card card h-100 border-0 shadow-sm overflow-hidden bg-transparent">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=600" class="card-img-top" alt="Room">
+                        <div class="card-body px-0">
+                            <h5 class="fw-bold">Superior Suite</h5>
+                            <p class="text-muted small">Starting from $240/night</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="room-card card h-100 border-0 shadow-sm overflow-hidden bg-transparent">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600" class="card-img-top" alt="Room">
+                        <div class="card-body px-0">
+                            <h5 class="fw-bold">Garden Villa</h5>
+                            <p class="text-muted small">Starting from $310/night</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mx-auto">
+                    <div class="room-card card h-100 border-0 shadow-sm overflow-hidden bg-transparent">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600" class="card-img-top" alt="Room">
+                        <div class="card-body px-0">
+                            <h5 class="fw-bold">Penthouse</h5>
+                            <p class="text-muted small">Starting from $850/night</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lounge" class="py-5 lounge-bg">
+        <div class="container py-lg-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1560624052-449f5ddf0c31?auto=format&fit=crop&w=800" class="img-fluid shadow" alt="Lounge">
+                </div>
+                <div class="col-lg-5 offset-lg-1">
+                    <h2 class="h-font display-6 mb-4">The Twilight Lounge</h2>
+                    <p class="text-muted mb-4">Experience our curated selection of spirits and jazz. A place where the architecture meets the atmosphere.</p>
+                    <div class="d-flex gap-4">
+                        <div><h6 class="fw-bold mb-0">OPEN</h6><span class="small text-muted">4PM - 12AM</span></div>
+                        <div><h6 class="fw-bold mb-0">DRESS</h6><span class="small text-muted">Smart Casual</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <h2 class="h-font text-center mb-5">Visual Essence</h2>
+            <div class="row g-3">
+                <div class="col-md-8 col-sm-12"><img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1200" class="img-fluid w-100 gallery-img" alt="Gallery"></div>
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=600" class="img-fluid w-100 gallery-img" alt="Gallery"></div>
+                <div class="col-md-4 col-sm-6"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=600" class="img-fluid w-100 gallery-img" alt="Gallery"></div>
+                <div class="col-md-8 col-sm-12"><img src="https://images.unsplash.com/photo-1544124499-58912cbddaad?auto=format&fit=crop&w=1200" class="img-fluid w-100 gallery-img" alt="Gallery"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 bg-purple text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="h-font mb-3">AURA RESORT</h4>
+                    <p class="small opacity-75">Defining hospitality through minimalist design and unmatched service.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small opacity-75">
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Terms of Service</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase fw-bold mb-3">Stay Connected</h6>
+                    <div class="d-flex gap-3 fs-5">
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-facebook"></i>
+                        <i class="bi bi-twitter-x"></i>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 opacity-25">
+            <p class="text-center small mb-0 opacity-50">&copy; 2026 Aura Resort Hotel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const html = document.documentElement;
+
+        themeToggle.addEventListener('click', () => {
+            if (html.getAttribute('data-bs-theme') === 'light') {
+                html.setAttribute('data-bs-theme', 'dark');
+                themeIcon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+            } else {
+                html.setAttribute('data-bs-theme', 'light');
+                themeIcon.classList.replace('bi-sun-fill', 'bi-moon-stars-fill');
+            }
+        });
+    </script>
+</body>
+</html> -->

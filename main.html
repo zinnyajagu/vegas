@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Stay | Boutique Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-purple sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">LUXE STAY</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small fw-bold">
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#rooms">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link ms-lg-3 btn btn-outline-light btn-sm rounded-0" href="#book">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-header d-flex align-items-center justify-content-center text-center text-white">
+        <div class="container">
+            <h1 class="display-2 mb-3">Escape to Elegance</h1>
+            <p class="lead mb-4">Discover a sanctuary of luxury in the heart of the city.</p>
+        </div>
+    </header>
+
+    <section id="book" class="container">
+        <div class="booking-card bg-white shadow-lg p-4 p-md-5">
+            <form class="row g-4 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label text-uppercase x-small fw-bold text-muted">Check-In</label>
+                    <input type="date" class="form-control-minimal">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label text-uppercase x-small fw-bold text-muted">Check-Out</label>
+                    <input type="date" class="form-control-minimal">
+                </div>
+                <div class="col-md-4">
+                    <button type="submit" class="btn btn-purple w-100 py-3 text-uppercase fw-bold">Check Availability</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section id="rooms" class="py-5 mt-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 h-font">Our Accommodations</h2>
+                <div class="underline mx-auto"></div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="room-card card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="room-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800" class="card-img-top" alt="Superior Room">
+                        </div>
+                        <div class="card-body p-4">
+                            <h4 class="card-title h-font">Superior Suite</h4>
+                            <p class="text-muted small">Modern comfort with premium linens and city views.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-auto">
+                                <span class="fw-bold text-purple">$199 / Night</span>
+                                <a href="#" class="text-decoration-none text-uppercase x-small fw-bold text-dark">Details →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="room-card card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="room-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800" class="card-img-top" alt="Executive Room">
+                        </div>
+                        <div class="card-body p-4">
+                            <h4 class="card-title h-font">Executive Villa</h4>
+                            <p class="text-muted small">Private balcony and dedicated workspace for professionals.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-auto">
+                                <span class="fw-bold text-purple">$350 / Night</span>
+                                <a href="#" class="text-decoration-none text-uppercase x-small fw-bold text-dark">Details →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mx-auto">
+                    <div class="room-card card h-100 border-0 shadow-sm overflow-hidden">
+                        <div class="room-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800" class="card-img-top" alt="Penthouse">
+                        </div>
+                        <div class="card-body p-4">
+                            <h4 class="card-title h-font">Grand Penthouse</h4>
+                            <p class="text-muted small">The ultimate luxury experience with panoramic views.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-auto">
+                                <span class="fw-bold text-purple">$850 / Night</span>
+                                <a href="#" class="text-decoration-none text-uppercase x-small fw-bold text-dark">Details →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

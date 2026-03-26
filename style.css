@@ -1,0 +1,86 @@
+/* :root {
+    --primary-purple: #2e0249;
+    --accent-purple: #570a57;
+    --transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+} */
+
+/* Light/Dark Adjustments */
+/* [data-bs-theme="light"] {
+    --bg-accent: #f8f6fa;
+    --text-main: #333;
+} */
+
+/* [data-bs-theme="dark"] {
+    --bg-accent: #1a012a;
+    --text-main: #f8f9fa;
+    background-color: #12001f;
+} */
+
+/* body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    transition: background-color var(--transition);
+}
+
+.h-font { font-family: 'Playfair Display', serif; }
+.text-purple { color: var(--primary-purple); }
+.bg-purple { background-color: var(--primary-purple); } */
+
+/* Navigation Customization
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+}
+[data-bs-theme="dark"] .navbar {
+    background-color: rgba(46, 2, 73, 0.95);
+}
+[data-bs-theme="dark"] .navbar-brand, 
+[data-bs-theme="dark"] .nav-link {
+    color: white !important;
+}
+
+Hero Section
+.hero-header {
+    height: 90vh;
+    background: linear-gradient(rgba(46, 2, 73, 0.4), rgba(46, 2, 73, 0.4)), 
+                url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.btn-purple {
+    background-color: var(--primary-purple);
+    color: white;
+    transition: var(--transition);
+}
+.btn-purple:hover {
+    background-color: var(--accent-purple);
+    color: white;
+    transform: translateY(-2px);
+}
+
+Sections
+.underline {
+    width: 50px;
+    height: 2px;
+    background-color: var(--accent-purple);
+}
+
+.lounge-bg {
+    background-color: var(--bg-accent);
+}
+
+.gallery-img {
+    height: 300px;
+    object-fit: cover;
+    transition: var(--transition);
+}
+.gallery-img:hover {
+    filter: brightness(70%);
+    cursor: pointer;
+}
+
+Footer Customization
+footer {
+    border-top: 5px solid var(--accent-purple);
+} */

@@ -1,0 +1,78 @@
+/* 
+:root {
+    --purple-main: #2e0249;
+    --purple-light: #570a57;
+    --purple-accent: #a91079;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.h-font { font-family: 'Playfair Display', serif; }
+.x-small { font-size: 0.75rem; }
+.bg-purple { background-color: var(--purple-main); }
+.text-purple { color: var(--purple-main); }
+.btn-purple { 
+    background-color: var(--purple-main); 
+    color: white; 
+    border-radius: 0;
+}
+.btn-purple:hover { 
+    background-color: var(--purple-light); 
+    color: white; 
+} */
+
+/* Hero Section */
+/* .hero-header {
+    height: 80vh;
+    background: linear-gradient(rgba(46, 2, 73, 0.5), rgba(46, 2, 73, 0.5)), 
+                url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+} */
+
+/* Minimalist Form Inputs */
+/* .booking-card {
+    margin-top: -80px;
+    border-radius: 4px;
+}
+
+.form-control-minimal {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    background: transparent;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.form-control-minimal:focus {
+    border-bottom-color: var(--purple-accent);
+    box-shadow: 0 4px 6px -6px rgba(0,0,0,0.2);
+}
+
+Room Cards
+.underline {
+    width: 60px;
+    height: 3px;
+    background-color: var(--purple-accent);
+}
+
+.room-img-wrapper {
+    height: 250px;
+    overflow: hidden;
+}
+
+.room-card img {
+    transition: transform 0.5s ease;
+    object-fit: cover;
+    height: 100%;
+}
+
+.room-card:hover img {
+    transform: scale(1.1);
+} */

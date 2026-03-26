@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Lounge</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg sticky-top shadow-sm transition-all">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-purple" href="#">AURA RESORT</a>
+            
+            <div class="d-flex align-items-center order-lg-last">
+                <button class="btn btn-link nav-link px-3" id="themeToggle">
+                    <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                </button>
+                <button class="navbar-toggler border-0 ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto small fw-bold text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lounge.html">Lounge</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="booking.html">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<section class="lounge">
+  <div class="lounge-container">
+    
+    <div class="lounge-image">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Hotel Lounge">
+    </div>
+
+    <div class="lounge-content">
+      <h2>Luxury Lounge Experience</h2>
+      <p>
+        Step into comfort and elegance in our exclusive hotel lounge. 
+        Designed with modern sophistication, our lounge offers a perfect 
+        space to relax, socialize, or enjoy premium refreshments.
+      </p>
+
+      <ul class="lounge-features">
+        <li>✔ Premium Drinks & Cocktails</li>
+        <li>✔ Cozy Seating & Ambient Lighting</li>
+        <li>✔ Free High-Speed Wi-Fi</li>
+        <li>✔ Live Music & Entertainment</li>
+      </ul>
+
+      <a href="#" class="btn">Explore Lounge</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="py-5 bg-purple text-white">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h4 class="h-font mb-3">AURA RESORT</h4>
+                    <p class="small opacity-75">Defining hospitality through minimalist design and unmatched service.</p>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small opacity-75">
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Terms of Service</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="text-uppercase fw-bold mb-3">Stay Connected</h6>
+                    <div class="d-flex gap-3 fs-5">
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-facebook"></i>
+                        <i class="bi bi-twitter-x"></i>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 opacity-25">
+            <p class="text-center small mb-0 opacity-50">&copy; 2026 Aura Resort Hotel. All rights reserved.</p>
+        </div>
+    </footer>
+
+   
+<!-- Light and Dark Mood -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const html = document.documentElement;
+
+        themeToggle.addEventListener('click', () => {
+            if (html.getAttribute('data-bs-theme') === 'light') {
+                html.setAttribute('data-bs-theme', 'dark');
+                themeIcon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+            } else {
+                html.setAttribute('data-bs-theme', 'light');
+                themeIcon.classList.replace('bi-sun-fill', 'bi-moon-stars-fill');
+            }
+        });
+    </script>
+
+
+
+
+
+
+</body>
+</html>
